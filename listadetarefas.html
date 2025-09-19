@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <style>
+        /* Estilos Gerais */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Estilo do Item da Tarefa */
+.todo-item {
+    width: 300px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 15px;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+/* Efeito de hover no item */
+.todo-item:hover {
+    transform: translateY(-5px);
+}
+
+/* Título da Tarefa */
+h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Descrição da Tarefa */
+p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+/* Estilo do Status */
+span {
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Status Pendente */
+.status-pendente {
+    background-color: #e74c3c;
+    color: #fff;
+}
+
+/* Status Em Progresso */
+.status-em-progresso {
+    background-color: #f39c12;
+    color: #fff;
+}
+
+/* Status Concluída */
+.status-concluida {
+    background-color: #2ecc71;
+    color: #fff;
+}
+
+/* Riscar o título de tarefas concluídas */
+.todo-item.concluida h3 {
+    text-decoration: line-through;
+    color: #95a5a6;
+}
+
+    </style>
+</head>
+<body>
+    <div class="todo-item pendente">
+        <h3>Tarefa 1: Comprar leite</h3>
+        <p>Comprar 2 litros de leite no supermercado.</p>
+        <span class="status-pendente">Pendente</span>
+    </div>
+
+    <div class="todo-item em-progresso">
+        <h3>Tarefa 2: Estudar para prova</h3>
+        <p>Estudar os capítulos 3 e 4 de matemática.</p>
+        <span class="status-em-progresso">Em Progresso</span>
+    </div>
+
+    <div class="todo-item concluida">
+        <h3>Tarefa 3: Fazer exercícios físicos</h3>
+        <p>30 minutos de corrida no parque.</p>
+        <span class="status-concluida">Concluída</span>
+    </div>
+</body>
+</html>
